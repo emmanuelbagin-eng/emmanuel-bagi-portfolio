@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Emmanuel NDUWAYO BAGI | Logistics, Information Systems &amp; AI</title>
+<meta name="description" content="Emmanuel Nduwayo Bagi, based in Kinshasa (DRC): logistics and supply chain, information systems and ERP, AI and automation."/>
+<meta name="theme-color" content="#0d1f3c"/>
+<meta property="og:title" content="Emmanuel NDUWAYO BAGI"/>
+<meta property="og:description" content="Logistics and supply chain, information systems and ERP, AI and automation. Kinshasa, DRC."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://emmanuel-bagi-portfolio.vercel.app/"/>
+<meta property="og:image" content="https://emmanuel-bagi-portfolio.vercel.app/emmanuel-bagi.jpg"/>
+<link rel="canonical" href="https://emmanuel-bagi-portfolio.vercel.app/"/>
+<link rel="preload" as="image" href="emmanuel-bagi.jpg" fetchpriority="high"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#f7f4ef;--white:#fff;--navy:#0d1f3c;--navy-l:#2a4a7f;
+  --gold:#c9a96e;--gold-d:#8a6a2f;--text:#1a1a2e;--mid:#44445f;--light:#5f5f7d;
+  --border:#ddd8d0;--borderl:#eeeae3;
+  --fd:'Cormorant Garamond',Georgia,serif;
+  --fb:'DM Sans',system-ui,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--text);font-family:var(--fb);font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(247,244,239,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--borderl);padding:0 4rem;height:64px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-family:var(--fd);font-size:1.1rem;font-weight:500;color:var(--navy);text-decoration:none;letter-spacing:.02em}
+.nav-right{display:flex;align-items:center;gap:2rem}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--navy)}
+.lang-toggle{display:flex;border:1px solid var(--border);overflow:hidden;flex-shrink:0}
+.lang-btn{background:transparent;border:none;padding:.35rem .8rem;font-family:var(--fb);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--light);cursor:pointer;transition:background .2s,color .2s}
+.lang-btn.active{background:var(--navy);color:var(--white)}
+.lang-btn:hover:not(.active){background:var(--borderl);color:var(--navy)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;margin-left:.5rem}
+.hamburger span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px;transition:all .3s}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;background:rgba(247,244,239,.98);border-bottom:1px solid var(--border);padding:1.5rem 2rem;z-index:99;flex-direction:column}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:.95rem;min-height:44px;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);text-decoration:none;padding:.75rem 0;border-bottom:1px solid var(--borderl);display:block}
+.mobile-menu a:last-child{border-bottom:none}
+
+/* LAYOUT */
+.sw{padding:7rem 4rem;max-width:1100px;margin:0 auto}
+.slabel{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d);margin-bottom:1.5rem;display:flex;align-items:center;gap:1rem}
+.slabel::after{content:'';display:block;width:36px;height:1px;background:var(--gold)}
+.sh{font-family:var(--fd);font-size:clamp(1.9rem,3.5vw,2.8rem);font-weight:300;color:var(--navy);line-height:1.2;margin-bottom:2rem}
+.sh em{font-style:italic;color:var(--navy-l)}
+
+/* HERO */
+#hero{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;padding:9rem 4rem 5rem;max-width:1100px;margin:0 auto}
+.htag{display:inline-block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);border:1px solid var(--gold);line-height:1.6;padding:.38rem .9rem;margin-bottom:1.5rem}
+.hname{font-family:var(--fd);font-size:clamp(3.2rem,5.5vw,5rem);font-weight:400;line-height:1.0;color:var(--navy);margin-bottom:.5rem;letter-spacing:-.01em}
+.hname em{font-style:italic;font-weight:300;color:var(--navy-l);display:block;font-size:clamp(2.8rem,5vw,4.5rem)}
+.htitle{font-family:var(--fd);font-size:1.2rem;font-weight:400;color:var(--mid);margin-bottom:1.2rem;font-style:italic}
+.hdesc{font-size:1rem;color:var(--mid);max-width:460px;line-height:1.85;margin-bottom:1rem}
+.hloc{display:flex;align-items:center;gap:.5rem;font-size:.76rem;color:var(--light);letter-spacing:.08em;text-transform:uppercase;margin-bottom:1.2rem}
+.hloc::before{content:'\25C6';color:var(--gold);font-size:.45rem}
+/* Social icons */
+.hsocial{display:flex;gap:.75rem;margin-bottom:2rem}
+.hsocial a{width:36px;height:36px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--mid);font-size:.85rem;transition:background .2s,color .2s,border-color .2s;font-family:var(--fb);font-weight:500;font-size:.7rem;letter-spacing:.05em}
+.hsocial a:hover{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.hact{display:flex;gap:1rem;flex-wrap:wrap}
+.bp{display:inline-flex;align-items:center;gap:.5rem;background:var(--navy);color:var(--white);padding:.82rem 1.8rem;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:1px solid var(--navy);transition:background .25s;font-family:var(--fb)}
+.bp:hover{background:var(--navy-l);border-color:var(--navy-l)}
+.bs{display:inline-flex;align-items:center;gap:.5rem;background:transparent;color:var(--navy);padding:.82rem 1.8rem;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:1px solid var(--navy);transition:background .25s,color .25s}
+.bs:hover{background:var(--navy);color:var(--white)}
+.hpw{position:relative;width:min(320px,100%);aspect-ratio:567/800;height:auto;margin:0 auto}
+.hpw::before{content:'';position:absolute;top:14px;left:14px;right:-14px;bottom:-14px;border:1px solid var(--gold);z-index:0}
+.hph{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+
+/* ABOUT + COUNTERS */
+#about{border-top:1px solid var(--border)}
+.agrid{display:grid;grid-template-columns:2fr 1fr;gap:5rem;align-items:start}
+.at{font-size:.98rem;color:var(--mid);line-height:1.9;margin-bottom:1.4rem}
+.si{padding-bottom:1.8rem;border-bottom:1px solid var(--borderl);margin-bottom:1.8rem}
+.si:last-child{border-bottom:none;padding-bottom:0;margin-bottom:0}
+.sn{font-family:var(--fd);font-size:2.6rem;font-weight:300;color:var(--navy);line-height:1;margin-bottom:.25rem}
+.sl{font-size:.76rem;color:var(--light);letter-spacing:.1em;text-transform:uppercase}
+
+/* SKILLS */
+#skills{border-top:1px solid var(--border)}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--border);margin-top:.5rem}
+.sc{background:var(--cream);padding:2.2rem 1.8rem}
+.sct{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d);margin-bottom:1.3rem;padding-bottom:.9rem;border-bottom:1px solid var(--borderl)}
+.stag{display:block;font-size:.88rem;color:var(--mid);padding:.32rem 0;transition:color .2s}
+.stag:hover{color:var(--navy)}
+
+/* PROJECTS */
+#projects{border-top:1px solid var(--border)}
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--border);margin-top:.5rem}
+.pc{background:var(--cream);padding:2.2rem;display:flex;flex-direction:column;gap:.85rem;transition:background .2s}
+.pc:hover{background:var(--white)}
+.pnum{font-family:var(--fd);font-size:.82rem;color:var(--gold-d);letter-spacing:.15em}
+.ptitle{font-family:var(--fd);font-size:1.35rem;font-weight:400;color:var(--navy);line-height:1.25}
+.picon{width:48px;height:48px;background:var(--navy);display:flex;align-items:center;justify-content:center;margin-bottom:.2rem;flex-shrink:0}
+.picon span{color:var(--gold);font-size:1.3rem}
+.pdesc{font-size:.9rem;color:var(--mid);line-height:1.8}
+.pres{font-size:.8rem;color:var(--navy-l);padding:.55rem 0;border-top:1px solid var(--borderl);border-bottom:1px solid var(--borderl)}
+.ptags{display:flex;flex-wrap:wrap;gap:.45rem}
+.ptag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--light);border:1px solid var(--border);padding:.22rem .65rem}
+
+/* CERTIFICATIONS */
+#certifications{border-top:1px solid var(--border)}
+.cgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--border);margin-top:.5rem}
+.cc{background:var(--cream);padding:1.8rem 2rem;display:flex;align-items:flex-start;gap:1.2rem;transition:background .2s}
+.cc:hover{background:var(--white)}
+.cc-dot{width:40px;height:40px;background:var(--navy);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cc-dot span{color:var(--gold);font-size:1rem}
+.cc-name{font-family:var(--fd);font-size:1.05rem;font-weight:400;color:var(--navy);margin-bottom:.25rem;line-height:1.3}
+.cc-org{font-size:.75rem;color:var(--gold-d);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.2rem}
+.cc-year{font-size:.74rem;color:var(--light)}
+
+/* EXPERIENCE */
+#experience{border-top:1px solid var(--border)}
+.ei{display:grid;grid-template-columns:minmax(7.5rem,9.5rem) minmax(0,1fr);gap:2rem;padding:1.8rem 0;border-bottom:1px solid var(--borderl)}
+.ei:first-of-type{border-top:1px solid var(--borderl)}
+.ep{font-size:.76rem;color:var(--light);padding-top:.2rem;line-height:1.5}
+.er{font-family:var(--fd);font-size:1.2rem;font-weight:400;color:var(--navy);margin-bottom:.2rem}
+.eo{font-size:.8rem;color:var(--gold-d);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.6rem}
+.ed{font-size:.92rem;color:var(--mid);line-height:1.8}
+
+/* CONTACT */
+#contact{background:var(--navy);padding:7rem 4rem}
+.ci{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:5rem}
+.ch{font-family:var(--fd);font-size:clamp(1.9rem,3.5vw,2.8rem);font-weight:300;color:var(--white);line-height:1.2;margin-bottom:1.2rem}
+.ch em{font-style:italic;color:var(--gold)}
+.cd{font-size:.95rem;color:rgba(255,255,255,.78);line-height:1.8;margin-bottom:2.2rem}
+.cl{display:flex;align-items:center;gap:1rem;text-decoration:none;color:rgba(255,255,255,.85);transition:color .2s;padding-bottom:1.1rem;border-bottom:1px solid rgba(255,255,255,.07);margin-bottom:1.1rem}
+.cl:last-child{border-bottom:none;margin-bottom:0}
+.cl:hover{color:var(--white)}
+.cicon{width:38px;height:38px;border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;color:var(--gold)}
+.clabel{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:.15rem}
+.cval{font-size:.92rem;color:rgba(255,255,255,.88)}
+.cform{display:flex;flex-direction:column;gap:1.1rem}
+.fg{display:flex;flex-direction:column;gap:.35rem}
+.fl{font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.fi,.ft{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.35);color:var(--white);padding:.82rem .9rem;font-family:var(--fb);font-size:.86rem;font-weight:300;outline:none;transition:border-color .2s;width:100%}
+.fi:focus,.ft:focus{border-color:var(--gold)}
+.ft{resize:vertical;min-height:110px}
+.fi::placeholder,.ft::placeholder{color:rgba(255,255,255,.55)}
+.bsend{background:var(--gold);color:var(--navy);border:none;padding:.88rem 1.8rem;font-family:var(--fb);font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;transition:opacity .2s;align-self:flex-start}
+.bsend:hover{opacity:.85}
+#fsuccess{font-size:.8rem;color:var(--gold);margin-top:.4rem;display:none}
+
+/* FOOTER */
+footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.06);padding:1.8rem 4rem;display:flex;align-items:center;justify-content:space-between}
+.fc,.fm{font-size:.78rem;color:rgba(255,255,255,.7)}
+
+/* FLOATING BUTTONS */
+.float-btns{position:fixed;bottom:2rem;right:2rem;z-index:200;display:flex;flex-direction:column;gap:.75rem;align-items:center}
+.float-wa{width:52px;height:52px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 16px rgba(37,211,102,.35);transition:transform .2s}
+.float-wa:hover{transform:scale(1.1)}
+.float-wa svg{width:26px;height:26px;fill:white}
+.float-top{width:40px;height:40px;background:var(--navy);border:1px solid rgba(255,255,255,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:rgba(255,255,255,.7);font-size:1rem;opacity:0;transition:opacity .3s,transform .2s;pointer-events:none}
+.float-top.show{opacity:1;pointer-events:auto}
+.float-top:hover{transform:translateY(-2px);color:var(--white)}
+
+/* ACCESSIBILITY */
+.skip{position:absolute;left:-9999px;top:0;z-index:300;background:var(--navy);color:var(--white);padding:.7rem 1.1rem;font-size:.85rem;text-decoration:none}
+.skip:focus{left:1rem;top:1rem}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.no-js .fi2{opacity:1;transform:none}
+.hsocial a{width:44px;height:44px}
+.hsocial svg,.cicon svg{width:18px;height:18px;fill:currentColor}
+.bp,.bs{min-height:44px}
+.hdomains{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.4rem}
+.hdomains li{font-size:.78rem;color:var(--navy);background:var(--white);border:1px solid var(--border);padding:.35rem .75rem}
+.lang-btn{min-height:36px}
+.form-status{font-size:.85rem;color:var(--gold);margin-top:.4rem;min-height:1.2em}
+.form-status.err{color:#ffb4a8}
+.cv-note{font-size:.78rem;color:var(--light);margin-top:.8rem}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .fi2{opacity:1;transform:none}
+}
+
+
+/* TYPOGRAPHY SYSTEM (28/11/2026) : polices et hiérarchie, sans changement de texte */
+:root{--fd:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;--fb:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--d-w:600;--d-w-strong:700;--d-ls:-.022em;--d-lh:1.08;--em-style:normal;--em-w:500;--sz-ptitle:1.18rem;--sz-er:1.12rem;--sz-cc:1rem;--sz-htitle:1.08rem;--htitle-ff:var(--fb);--htitle-style:normal;--htitle-w:500;--logo-w:700;--logo-sz:1rem;--hn:.95;}
+body{font-weight:400;line-height:1.65;font-kerning:normal;text-rendering:optimizeLegibility;font-feature-settings:"kern","liga"}
+h1,h2,h3,.hname,.sh,.ch,.ptitle,.er,.cc-name{font-family:var(--fd);font-weight:var(--d-w);letter-spacing:var(--d-ls);text-wrap:balance}
+p,.ed,.pdesc,.at,.hdesc,.cd{text-wrap:pretty;overflow-wrap:break-word;hyphens:manual}
+.nav-logo{font-family:var(--fd);font-weight:var(--logo-w);font-size:var(--logo-sz);letter-spacing:-.005em}
+.nav-links a{font-size:.76rem;font-weight:500;letter-spacing:.1em}
+.lang-btn{font-weight:600;letter-spacing:.08em}
+.htag{font-weight:600;letter-spacing:.12em;font-size:.72rem}
+.hname{font-size:calc(clamp(2.7rem,5.6vw,4.7rem) * var(--hn));line-height:var(--d-lh);font-weight:var(--d-w-strong);margin-bottom:.9rem}
+.hname em{font-style:var(--em-style);font-weight:var(--em-w);font-size:.92em;line-height:var(--d-lh);display:block}
+.htitle{font-family:var(--htitle-ff);font-style:var(--htitle-style);font-weight:var(--htitle-w);font-size:var(--sz-htitle);line-height:1.5;color:var(--mid);max-width:480px}
+.hdomains li{font-weight:500;font-size:.8rem;letter-spacing:.01em}
+.hdesc,.at{font-size:1rem;line-height:1.75;max-width:62ch}
+.hloc{font-weight:500}
+.slabel{font-weight:600;letter-spacing:.18em;font-size:.72rem}
+.sh,.ch{font-size:clamp(1.85rem,3.3vw,2.6rem);line-height:1.15;margin-bottom:1.8rem}
+.sh em,.ch em{font-style:var(--em-style);font-weight:var(--em-w)}
+.sn{font-family:var(--fd);font-weight:var(--d-w);letter-spacing:var(--d-ls);font-variant-numeric:lining-nums tabular-nums}
+.sl{font-weight:500;letter-spacing:.08em;line-height:1.5}
+.sct{font-weight:600;letter-spacing:.14em}
+.stag{font-size:.92rem;line-height:1.5}
+.ptitle{font-size:var(--sz-ptitle);line-height:1.3}
+.pnum{font-family:var(--fb);font-weight:600;font-size:.76rem;letter-spacing:.14em}
+.pdesc{font-size:.93rem;line-height:1.7}
+.pres{font-size:.86rem;font-weight:500;line-height:1.55}
+.ptag{font-weight:500;letter-spacing:.06em}
+.cc-name{font-size:var(--sz-cc);line-height:1.35}
+.cc-org{font-weight:600;letter-spacing:.07em;font-size:.72rem}
+.cc-year{font-size:.8rem}
+.ep{font-size:.82rem;font-weight:500;font-variant-numeric:tabular-nums;color:var(--mid)}
+.er{font-size:var(--sz-er);line-height:1.3;margin-bottom:.3rem}
+.eo{font-weight:600;letter-spacing:.07em;font-size:.76rem}
+.ed{font-size:.95rem;line-height:1.75}
+.bp,.bs{font-weight:600;letter-spacing:.08em;font-size:.8rem}
+.cd{font-size:1rem;line-height:1.75}
+.clabel{font-weight:600}
+.cval{font-size:.95rem}
+.fl{font-weight:600;letter-spacing:.1em}
+.fi,.ft{font-size:1rem;font-weight:400}
+.bsend{font-weight:600;letter-spacing:.1em}
+.fc,.fm{font-size:.8rem}
+@media(max-width:56.25em){
+  .hname{font-size:calc(clamp(2.3rem,9vw,2.9rem) * var(--hn))}
+  .sh,.ch{font-size:clamp(1.6rem,6.5vw,2rem)}
+  .hdesc,.at,.ed,.pdesc{font-size:.97rem}
+  .nav-links a{letter-spacing:.08em}
+}
+@media(max-width:30em){
+  .hname{font-size:calc(2.2rem * var(--hn))}
+  .htag{letter-spacing:.08em}
+  .slabel{letter-spacing:.14em}
+  .eo,.cc-org{letter-spacing:.04em}
+}
+
+
+/* FADE */
+.fi2{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.fi2.visible{opacity:1;transform:translateY(0)}
+
+/* TABLET */
+@media(max-width:64em) and (min-width:56.3125em){
+  nav{padding:0 3rem}
+  #hero{gap:2.5rem;padding:8rem 3rem 4rem}
+  .sw{padding:5rem 3rem}
+  #contact{padding:5rem 3rem}
+}
+/* MOBILE */
+@media(max-width:56.25em){
+  nav{padding:0 1.5rem}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  #hero{grid-template-columns:1fr;padding:7.5rem 1.5rem 4rem;gap:2.5rem}
+  .hero-img{order:-1}
+  .hname{font-size:2.8rem}
+  .hname em{font-size:2.5rem}
+  .sw{padding:4.5rem 1.5rem}
+  .agrid,.ci{grid-template-columns:1fr;gap:2.5rem}
+  .sgrid,.pgrid,.cgrid{grid-template-columns:1fr}
+  #contact{padding:4.5rem 1.5rem}
+  footer{padding:1.8rem 1.5rem;flex-direction:column;gap:.4rem;text-align:center}
+  .ei{grid-template-columns:1fr;gap:.4rem}
+  .float-btns{bottom:1.2rem;right:1.2rem}
+}
+@media(max-width:30em){
+  .hname{font-size:2.2rem}
+  .hname em{font-size:2rem}
+  .lang-btn{padding:.35rem .6rem}
+  .hact{flex-direction:column}
+  .bp,.bs{justify-content:center;text-align:center}
+  nav{padding:0 1rem}
+  .nav-logo{font-size:.95rem}
+  .nav-right{gap:.75rem}
+  .float-wa{width:46px;height:46px}
+}
+/* RESPONSIVE MULTI-APPAREILS (28/11/2026) */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img{max-width:100%}
+.hph{width:100%;height:100%;object-fit:contain}
+.agrid>*,.ci>*,.sgrid>*,.pgrid>*,.cgrid>*,#hero>*{min-width:0}
+/* zones de sécurité (encoches, barres système) */
+nav{padding-left:max(clamp(1rem,4vw,4rem),env(safe-area-inset-left));padding-right:max(clamp(1rem,4vw,4rem),env(safe-area-inset-right));padding-top:env(safe-area-inset-top);height:auto;min-height:calc(64px + env(safe-area-inset-top));gap:1rem}
+.mobile-menu{top:calc(64px + env(safe-area-inset-top));padding-left:max(2rem,env(safe-area-inset-left));padding-right:max(2rem,env(safe-area-inset-right));max-height:calc(100vh - 64px - env(safe-area-inset-top));max-height:calc(100dvh - 64px - env(safe-area-inset-top));overflow-y:auto;overscroll-behavior:contain}
+.float-btns{bottom:max(2rem,calc(env(safe-area-inset-bottom) + 1rem));right:max(2rem,calc(env(safe-area-inset-right) + 1rem));transition:opacity .25s,transform .25s}
+.float-btns.is-hidden .float-wa{display:none}
+.float-wa{transition:opacity .25s,transform .25s}
+footer{padding-bottom:max(1.8rem,calc(env(safe-area-inset-bottom) + 1rem))}
+[id]{scroll-margin-top:calc(72px + env(safe-area-inset-top))}
+/* petits textes : jamais sous 12 px */
+.ptag,.cc-org,.htag,.slabel,.sct,.fl,.clabel,.lang-btn,.nav-links a,.sl,.eo{font-size:max(.75rem,12px)}
+.nav-logo{display:inline-flex;align-items:center;min-height:44px;min-width:0;line-height:1.2}
+.nav-right{flex-shrink:0}
+.cc>div,.cl>div{min-width:0}
+.cval{overflow-wrap:anywhere}
+body,h1,h2,h3,.er,.ptitle,.cc-name,.sh,.ch{overflow-wrap:break-word}
+.nav-logo{overflow-wrap:anywhere}
+.ptags{min-width:0;max-width:100%}
+.ptag{max-width:100%;overflow-wrap:anywhere}
+@media (min-width:56.3125em) and (max-width:73.75em){.nav-links{gap:1.15rem}.nav-links a{letter-spacing:.06em}.nav-right{gap:1.25rem}}
+@media (min-width:56.3125em) and (max-width:62.5em){.nav-links{display:none}.hamburger{display:flex}}
+/* tablette portrait et grand téléphone paysage : accueil sur deux colonnes */
+@media (min-width:40em) and (max-width:56.25em){
+  #hero{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:2.5rem;padding-left:max(2rem,env(safe-area-inset-left));padding-right:max(2rem,env(safe-area-inset-right))}
+  .hero-img{order:0}
+  .hpw{width:min(280px,100%)}
+}
+/* téléphone : une colonne */
+@media (max-width:39.9375em){
+  #hero{grid-template-columns:1fr;padding:calc(6.5rem + env(safe-area-inset-top)) max(1.25rem,env(safe-area-inset-right)) 3.5rem max(1.25rem,env(safe-area-inset-left));gap:2rem;min-height:0}
+  .hpw{width:min(230px,62vw)}
+  .sw,#contact{padding-left:max(1.25rem,env(safe-area-inset-left));padding-right:max(1.25rem,env(safe-area-inset-right))}
+  .hact{flex-direction:column;align-items:stretch}
+  .bp,.bs{justify-content:center}
+  .bsend{align-self:stretch}
+  .ci{gap:3rem}
+}
+@media (max-width:56.25em){
+  .ei{grid-template-columns:1fr;gap:.35rem}
+  .nav-right{gap:.75rem}
+  .float-btns{bottom:max(1rem,calc(env(safe-area-inset-bottom) + .75rem));right:max(1rem,calc(env(safe-area-inset-right) + .75rem))}
+  .hname{font-size:clamp(2.1rem,8.2vw,2.9rem)}
+  .hname em{font-size:.92em}
+  .nav-logo{font-size:clamp(.8rem,3.4vw,1rem)}
+  footer{padding-bottom:calc(env(safe-area-inset-bottom) + 5rem)}
+}
+/* très petits écrans (320 à 359 px) */
+@media (max-width:22.4375em){
+  .nav-logo{font-size:.8rem}
+  .lang-btn{padding:.3rem .5rem}
+  .hname{font-size:2rem}
+  .hsocial{gap:.5rem}
+  .hdomains li{font-size:.78rem}
+}
+/* téléphone en paysage (faible hauteur) */
+@media (orientation:landscape) and (max-height:31.25em){
+  #hero{min-height:0;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);padding-top:calc(5.5rem + env(safe-area-inset-top));padding-bottom:3rem;gap:2rem;align-items:start}
+  .hero-img{order:0}
+  .hpw{width:min(200px,100%)}
+  .hname{font-size:clamp(2rem,5vw,2.6rem)}
+  .mobile-menu a{min-height:44px;padding:.55rem 0}
+}
+@media (min-width:56.3125em){footer{padding-right:calc(env(safe-area-inset-right) + 6.5rem)}}
+/* grands écrans */
+@media (min-width:100em){
+  .sw,#hero,.ci{max-width:1240px}
+  #hero{min-height:min(100vh,1000px)}
+}
+
+/* très petits écrans : nom complet sur une ligne */
+@media (max-width:22.4375em){
+  .nav-right{gap:.4rem}
+  .nav-logo{font-size:.78rem;letter-spacing:-.01em}
+  .lang-btn{padding:.3rem .45rem}
+  .hamburger{margin-left:.15rem}
+}
+/* boutons flottants : masqués pendant la lecture (défilement vers le bas), visibles en remontant */
+.float-btns.is-reading{opacity:0;transform:translateY(12px);pointer-events:none}
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip" data-en="Skip to content" data-fr="Aller au contenu">Skip to content</a>
+<nav aria-label="Main">
+  <a href="#hero" class="nav-logo">Emmanuel Nduwayo Bagi</a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#about" data-en="About" data-fr="&Agrave; propos">About</a></li>
+      <li><a href="#experience" data-en="Experience" data-fr="Exp&eacute;rience">Experience</a></li>
+      <li><a href="#projects" data-en="Projects" data-fr="Projets">Projects</a></li>
+      <li><a href="#skills" data-en="Skills" data-fr="Comp&eacute;tences">Skills</a></li>
+      <li><a href="#certifications" data-en="Certificates" data-fr="Certificats">Certificates</a></li>
+      <li><a href="#contact" data-en="Contact" data-fr="Contact">Contact</a></li>
+    </ul>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" class="lang-btn active" id="btn-en" lang="en" aria-pressed="true" aria-label="English">EN</button>
+      <button type="button" class="lang-btn" id="btn-fr" lang="fr" aria-pressed="false" aria-label="Fran&ccedil;ais">FR</button>
+    </div>
+    <button type="button" class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <a href="#about" data-en="About" data-fr="&Agrave; propos">About</a>
+  <a href="#experience" data-en="Experience" data-fr="Exp&eacute;rience">Experience</a>
+  <a href="#projects" data-en="Projects" data-fr="Projets">Projects</a>
+  <a href="#skills" data-en="Skills" data-fr="Comp&eacute;tences">Skills</a>
+  <a href="#certifications" data-en="Certificates" data-fr="Certificats">Certificates</a>
+  <a href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
+</div>
+
+<main id="main">
+<section id="hero">
+  <div class="fi2">
+    <div class="htag" data-en="AI Engineer &amp; Independent Digital Consultant" data-fr="Ing&eacute;nieur IA &amp; Consultant Digital Ind&eacute;pendant">AI Engineer &amp; Independent Digital Consultant</div>
+    <h1 class="hname">Emmanuel<em>Nduwayo Bagi</em></h1>
+    <p class="htitle" data-en="Logistics, information systems and AI, built on field experience in the DRC." data-fr="Logistique, syst&egrave;mes d&rsquo;information et IA, sur la base d&rsquo;une exp&eacute;rience de terrain en RDC.">Logistics, information systems and AI, built on field experience in the DRC.</p>
+    <ul class="hdomains">
+      <li data-en="Logistics &amp; Supply Chain" data-fr="Logistique &amp; Supply Chain">Logistics &amp; Supply Chain</li>
+      <li data-en="Information Systems &amp; ERP" data-fr="Syst&egrave;mes d&rsquo;information &amp; ERP">Information Systems &amp; ERP</li>
+      <li data-en="AI &amp; Automation" data-fr="IA &amp; Automatisation">AI &amp; Automation</li>
+    </ul>
+    <p class="hdesc" data-en="Logistician from 2022 to 2025 and independent consultant since 2024: I combine procurement and stock management with Odoo and SAP, Power BI dashboards, and AI and automation tools for companies and NGOs." data-fr="Logisticien de 2022 &agrave; 2025 et consultant ind&eacute;pendant depuis 2024&nbsp;: j&rsquo;associe achats et gestion des stocks avec Odoo et SAP, des tableaux de bord Power BI et des outils d&rsquo;IA et d&rsquo;automatisation, pour des entreprises et des ONG.">Logistician from 2022 to 2025 and independent consultant since 2024: I combine procurement and stock management with Odoo and SAP, Power BI dashboards, and AI and automation tools for companies and NGOs.</p>
+    <div class="hloc" data-en="Kinshasa, Democratic Republic of the Congo" data-fr="Kinshasa, R&eacute;publique d&eacute;mocratique du Congo">Kinshasa, Democratic Republic of the Congo</div>
+    <div class="hsocial">
+      <a href="https://www.linkedin.com/in/emmanuel-bagi-n" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.7c0-1.36-.03-3.1-1.9-3.1-1.9 0-2.2 1.48-2.2 3v5.8H9z"/></svg></a>
+      <a href="mailto:emmanuel.bagi.n@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3zM5.3 7 12 11.4 18.7 7z"/></svg></a>
+      <a href="https://wa.me/243995504241" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 1.8 6.5L4 29l7.7-1.8A12.9 12.9 0 0 0 16 28c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.6c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.6 1.1 1.1-4.4-.3-.5A10.6 10.6 0 1 1 16 25.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8.6-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.3-.2-.7-.4z"/></svg></a>
+      <a href="https://github.com/emmanuelbagin-eng" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1a3.6 3.6 0 0 1 .1 2.7 3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+    </div>
+    <div class="hact">
+      <a href="mailto:emmanuel.bagi.n@gmail.com?subject=CV%20request%20%2F%20Demande%20de%20CV" class="bp" id="cv-btn" data-cv-file="CV_Emmanuel_NDUWAYO_BAGI.pdf" data-en="Request my CV" data-fr="Demander mon CV" data-en-dl="&#8595; Download CV (PDF)" data-fr-dl="&#8595; T&eacute;l&eacute;charger le CV (PDF)">Request my CV</a>
+      <a href="#contact" class="bs" data-en="Contact me" data-fr="Me contacter">Contact me</a>
+    </div>
+  </div>
+  <div class="hero-img fi2" style="transition-delay:.2s">
+    <div class="hpw">
+      <img src="emmanuel-bagi.jpg" width="567" height="800" alt="Portrait of Emmanuel Nduwayo Bagi" data-en-alt="Portrait of Emmanuel Nduwayo Bagi" data-fr-alt="Portrait d&rsquo;Emmanuel Nduwayo Bagi" class="hph" fetchpriority="high" decoding="async"/>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="sw">
+    <div class="slabel" data-en="About" data-fr="&Agrave; propos">About</div>
+    <div class="agrid">
+      <div class="fi2">
+        <h2 class="sh" data-en="Where technical skills meet <em>field experience.</em>" data-fr="Quand les comp&eacute;tences techniques rencontrent <em>le terrain.</em>">Where technical skills meet <em>field experience.</em></h2>
+        <p class="at" data-en="I am an AI engineer and independent digital consultant with a background in logistics and information systems. I hold the Dipl&ocirc;me de Licence en Conception des Syst&egrave;mes d&rsquo;Information from ISC Goma (2024). Between 2021 and 2025, I gained about four years of professional experience in the DRC in logistics, ERP systems (Odoo, SAP) and data collection, and I have worked as a consultant since 2024." data-fr="Je suis ing&eacute;nieur IA et consultant digital ind&eacute;pendant, avec un parcours en logistique et en syst&egrave;mes d&rsquo;information. Je suis titulaire du Dipl&ocirc;me de Licence en Conception des Syst&egrave;mes d&rsquo;Information de l&rsquo;ISC Goma (2024). Entre 2021 et 2025, j&rsquo;ai acquis environ quatre ans d&rsquo;exp&eacute;rience professionnelle en RDC en logistique, en ERP (Odoo, SAP) et en collecte de donn&eacute;es, et je suis consultant depuis 2024.">I am an AI engineer and independent digital consultant with a background in logistics and information systems. I hold the Dipl&ocirc;me de Licence en Conception des Syst&egrave;mes d&rsquo;Information from ISC Goma (2024). Between 2021 and 2025, I gained about four years of professional experience in the DRC in logistics, ERP systems (Odoo, SAP) and data collection, and I have worked as a consultant since 2024.</p>
+        <p class="at" data-en="I grew up in eastern DRC, an environment that demanded resourcefulness, adaptability and a practical approach to every challenge. Those formative years shaped the way I think about technology: not as an end in itself, but as a tool that must work reliably under real conditions, for real people." data-fr="J&rsquo;ai grandi dans l&rsquo;est de la RDC, un environnement exigeant qui a forg&eacute; ma r&eacute;silience et ma vision pratique de la technologie. Ces ann&eacute;es ont fac&ccedil;onn&eacute; ma mani&egrave;re de concevoir les solutions&nbsp;: non pas comme une fin en soi, mais comme des outils qui doivent fonctionner de mani&egrave;re fiable, dans des conditions r&eacute;elles, pour de vraies personnes.">I grew up in eastern DRC, an environment that demanded resourcefulness, adaptability and a practical approach to every challenge. Those formative years shaped the way I think about technology: not as an end in itself, but as a tool that must work reliably under real conditions, for real people.</p>
+        <p class="at" data-en="Today, based in Kinshasa, I work with organisations seeking to deploy AI, automate their operations or strengthen their data systems, and I train professionals in the use of AI tools." data-fr="Aujourd&rsquo;hui, bas&eacute; &agrave; Kinshasa, j&rsquo;accompagne des organisations qui souhaitent d&eacute;ployer l&rsquo;IA, automatiser leurs op&eacute;rations ou renforcer leurs syst&egrave;mes de donn&eacute;es, et je forme des professionnels &agrave; l&rsquo;utilisation des outils d&rsquo;IA.">Today, based in Kinshasa, I work with organisations seeking to deploy AI, automate their operations or strengthen their data systems, and I train professionals in the use of AI tools.</p>
+      </div>
+      <div class="fi2" style="transition-delay:.15s">
+        <div class="si"><div class="sn" data-count="4" data-suffix="">4</div><div class="sl" data-en="Years of professional experience in the DRC (2021 to 2025)" data-fr="Ann&eacute;es d&rsquo;exp&eacute;rience professionnelle en RDC (2021 &agrave; 2025)">Years of professional experience in the DRC (2021 to 2025)</div></div>
+        <div class="si"><div class="sn" data-count="2" data-suffix="">2</div><div class="sl" data-en="ERP systems deployed in the field (Odoo, SAP)" data-fr="ERP d&eacute;ploy&eacute;s sur le terrain (Odoo, SAP)">ERP systems deployed in the field (Odoo, SAP)</div></div>
+        <div class="si"><div class="sn" data-count="8" data-suffix="">8</div><div class="sl" data-en="Selected projects presented below" data-fr="Projets pr&eacute;sent&eacute;s ci-dessous">Selected projects presented below</div></div>
+        <div class="si"><div class="sn" data-count="4" data-suffix="">4</div><div class="sl" data-en="Languages spoken" data-fr="Langues parl&eacute;es">Languages spoken</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="sw">
+    <div class="slabel" data-en="Experience" data-fr="Exp&eacute;rience">Experience</div>
+    <h2 class="sh fi2" data-en="Professional Experience" data-fr="Exp&eacute;rience professionnelle">Professional Experience</h2>
+    <div class="ei fi2">
+      <div class="ep" data-en="Jan 2024 &ndash; Present" data-fr="Janv. 2024 &ndash; Pr&eacute;sent">Jan 2024 &ndash; Present</div>
+      <div>
+        <div class="er" data-en="AI Engineer &amp; Independent Digital Consultant" data-fr="Ing&eacute;nieur IA &amp; Consultant Digital Ind&eacute;pendant">AI Engineer &amp; Independent Digital Consultant</div>
+        <div class="eo" data-en="Kinshasa, DRC" data-fr="Kinshasa, RDC">Kinshasa, DRC</div>
+        <p class="ed" data-en="KoboToolbox forms for partner NGOs, Power BI dashboards consolidating KoboToolbox, ERP and field tools, data quality control, Microsoft Copilot and SharePoint with a permission-based document architecture, custom AI solutions (RAG assistants, chatbots), n8n and Make automations, and training of professionals in AI tools." data-fr="Formulaires KoboToolbox pour des ONG partenaires, tableaux de bord Power BI consolidant KoboToolbox, ERP et outils de terrain, contr&ocirc;le qualit&eacute; des donn&eacute;es, Microsoft Copilot et SharePoint avec une architecture documentaire par permissions, solutions d&rsquo;IA sur mesure (assistants RAG, chatbots), automatisations n8n et Make, et formation de professionnels aux outils d&rsquo;IA.">KoboToolbox forms for partner NGOs, Power BI dashboards consolidating KoboToolbox, ERP and field tools, data quality control, Microsoft Copilot and SharePoint with a permission-based document architecture, custom AI solutions (RAG assistants, chatbots), n8n and Make automations, and training of professionals in AI tools.</p>
+      </div>
+    </div>
+    <div class="ei fi2" style="transition-delay:.05s">
+      <div class="ep" data-en="Feb 2022 &ndash; Feb 2025" data-fr="F&eacute;vr. 2022 &ndash; F&eacute;vr. 2025">Feb 2022 &ndash; Feb 2025</div>
+      <div>
+        <div class="er" data-en="Logistician" data-fr="Logisticien">Logistician</div>
+        <div class="eo">MPEY MAAJABU BUSINESS SARL, Goma</div>
+        <p class="ed" data-en="Purchasing of goods and supplies and supplier follow-up, stock, order and delivery databases, Power BI and Excel dashboards, team supervision, coordination with program and finance teams, IT support and IT equipment inventory." data-fr="Achats de produits et fournitures et suivi des fournisseurs, bases de donn&eacute;es des stocks, commandes et livraisons, tableaux de bord Power BI et Excel, supervision d&rsquo;une &eacute;quipe, coordination avec les &eacute;quipes programmes et finances, support informatique et inventaire IT.">Purchasing of goods and supplies and supplier follow-up, stock, order and delivery databases, Power BI and Excel dashboards, team supervision, coordination with program and finance teams, IT support and IT equipment inventory.</p>
+      </div>
+    </div>
+    <div class="ei fi2" style="transition-delay:.1s">
+      <div class="ep" data-en="Jan 2021 &ndash; Jan 2022" data-fr="Janv. 2021 &ndash; Janv. 2022">Jan 2021 &ndash; Jan 2022</div>
+      <div>
+        <div class="er" data-en="Information Systems Assignments (Odoo and SAP ERP)" data-fr="Missions en syst&egrave;mes d&rsquo;information (ERP Odoo et SAP)">Information Systems Assignments (Odoo and SAP ERP)</div>
+        <div class="eo">ITC Consulting, Goma</div>
+        <p class="ed" data-en="Contribution to the deployment and configuration of Odoo and SAP, user training, procedure manuals and user guides, tracking systems and databases, support to client executives and implementation reports." data-fr="Contribution au d&eacute;ploiement et &agrave; la configuration d&rsquo;Odoo et SAP, formation des utilisateurs, manuels de proc&eacute;dures et guides utilisateurs, syst&egrave;mes de suivi et bases de donn&eacute;es, appui aux dirigeants clients et rapports de mise en &oelig;uvre.">Contribution to the deployment and configuration of Odoo and SAP, user training, procedure manuals and user guides, tracking systems and databases, support to client executives and implementation reports.</p>
+      </div>
+    </div>
+    <div class="ei fi2" style="transition-delay:.15s">
+      <div class="ep" data-en="Jul 2020 &ndash; Jan 2021" data-fr="Juil. 2020 &ndash; Janv. 2021">Jul 2020 &ndash; Jan 2021</div>
+      <div>
+        <div class="er" data-en="Intern" data-fr="Stagiaire">Intern</div>
+        <div class="eo">SANRU ONG, Goma</div>
+        <p class="ed" data-en="KoboToolbox deployment in health centres, form design and training of data collection agents, analytical reports for program management and administrative support to the coordination team." data-fr="D&eacute;ploiement de KoboToolbox dans des centres de sant&eacute;, conception des formulaires et formation des agents de collecte, rapports analytiques pour la direction des programmes et appui administratif &agrave; l&rsquo;&eacute;quipe de coordination.">KoboToolbox deployment in health centres, form design and training of data collection agents, analytical reports for program management and administrative support to the coordination team.</p>
+      </div>
+    </div>
+    <div class="ei fi2" style="transition-delay:.2s">
+      <div class="ep" data-en="Jul 2019 &ndash; Dec 2019" data-fr="Juil. 2019 &ndash; D&eacute;c. 2019">Jul 2019 &ndash; Dec 2019</div>
+      <div>
+        <div class="er" data-en="Intern" data-fr="Stagiaire">Intern</div>
+        <div class="eo">ONG AMIS CONGO, Goma</div>
+        <p class="ed" data-en="Management and archiving of import and export files (DGDA, OCC, DPROTEV) and coordination with customs agents and freight forwarders." data-fr="Gestion et archivage des dossiers d&rsquo;import et d&rsquo;export (DGDA, OCC, DPROTEV) et coordination avec les agents douaniers et transitaires.">Management and archiving of import and export files (DGDA, OCC, DPROTEV) and coordination with customs agents and freight forwarders.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="sw">
+    <div class="slabel" data-en="Work" data-fr="R&eacute;alisations">Work</div>
+    <h2 class="sh fi2" data-en="Selected Projects" data-fr="Projets s&eacute;lectionn&eacute;s">Selected Projects</h2>
+    <div class="pgrid">
+      <div class="pc fi2">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.3rem">
+          <div class="picon"><span>&#129302;</span></div>
+          <div class="pnum">01</div>
+        </div>
+        <h3 class="ptitle" data-en="AI Customs Compliance Assistant" data-fr="Assistant IA de Conformit&eacute; Douani&egrave;re">AI Customs Compliance Assistant</h3>
+        <p class="pdesc" data-en="RAG-based AI assistant for customs agencies in Kinshasa. Automated document compliance checks against DGDA regulations with real-time report generation and SharePoint integration." data-fr="Assistant IA bas&eacute; sur RAG pour les agences douani&egrave;res de Kinshasa. V&eacute;rification automatique de conformit&eacute; documentaire selon les r&eacute;glementations DGDA, avec g&eacute;n&eacute;ration de rapports en temps r&eacute;el.">RAG-based AI assistant for customs agencies in Kinshasa. Automated document compliance checks against DGDA regulations with real-time report generation and SharePoint integration.</p>
+        <div class="pres" data-en="&#8599; DGDA document compliance checks supported by a RAG assistant" data-fr="&#8599; Contr&ocirc;les de conformit&eacute; documentaire DGDA appuy&eacute;s par un assistant RAG">&#8599; DGDA document compliance checks supported by a RAG assistant</div>
+        <div class="ptags"><span class="ptag">Claude API</span><span class="ptag">RAG</span><span class="ptag">Python</span><span class="ptag">SharePoint</span></div>
+      </div>
+      <div class="pc fi2" style="transition-delay:.1s">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.3rem">
+          <div class="picon"><span>&#128202;</span></div>
+          <div class="pnum">02</div>
+        </div>
+        <h3 class="ptitle" data-en="Power BI Operations Dashboard Suite" data-fr="Suite de Tableaux de Bord Power BI">Power BI Operations Dashboard Suite</h3>
+        <p class="pdesc" data-en="Built and maintained Power BI dashboards for logistics and humanitarian organisations, consolidating data from KoboToolbox, ERP systems, and field tools into real-time management views." data-fr="Construction et maintenance de tableaux de bord Power BI pour des organisations logistiques et humanitaires, consolidant les donn&eacute;es de KoboToolbox, ERP et outils terrain en vues op&eacute;rationnelles en temps r&eacute;el.">Built and maintained Power BI dashboards for logistics and humanitarian organisations, consolidating data from KoboToolbox, ERP systems, and field tools into real-time management views.</p>
+        <div class="pres" data-en="&#8599; One consolidated view of KoboToolbox, ERP and field data" data-fr="&#8599; Une vue consolid&eacute;e des donn&eacute;es KoboToolbox, ERP et terrain">&#8599; One consolidated view of KoboToolbox, ERP and field data</div>
+        <div class="ptags"><span class="ptag">Power BI</span><span class="ptag">KoboToolbox</span><span class="ptag">SQL</span><span class="ptag">Odoo</span></div>
+      </div>
+      <div class="pc fi2" style="transition-delay:.15s">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.3rem">
+          <div class="picon"><span>&#128483;</span></div>
+          <div class="pnum">03</div>
+        </div>
+        <h3 class="ptitle" data-en="Multilingual AI Chatbot for NGO" data-fr="Chatbot IA Multilingue pour ONG">Multilingual AI Chatbot for NGO</h3>
+        <p class="pdesc" data-en="Intelligent chatbot enabling beneficiaries to access services information in French, Lingala, and Swahili. Available 24/7 with no staff intervention, connected to the organisation&rsquo;s internal knowledge base." data-fr="Chatbot intelligent permettant aux b&eacute;n&eacute;ficiaires d&rsquo;acc&eacute;der aux informations sur les services en fran&ccedil;ais, lingala et swahili. Disponible 24&nbsp;h/24 sans intervention du personnel, connect&eacute; &agrave; la base de connaissances interne.">Intelligent chatbot enabling beneficiaries to access services information in French, Lingala, and Swahili. Available 24/7 with no staff intervention, connected to the organisation&rsquo;s internal knowledge base.</p>
+        <div class="pres" data-en="&#8599; Information available in French, Lingala and Swahili" data-fr="&#8599; Informations disponibles en fran&ccedil;ais, lingala et swahili">&#8599; Information available in French, Lingala and Swahili</div>
+        <div class="ptags"><span class="ptag">Gemini API</span><span class="ptag">LangChain</span><span class="ptag">n8n</span><span class="ptag" data-en="Multilingual" data-fr="Multilingue">Multilingual</span></div>
+      </div>
+      <div class="pc fi2" style="transition-delay:.2s">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.3rem">
+          <div class="picon"><span>&#9881;</span></div>
+          <div class="pnum">04</div>
+        </div>
+        <h3 class="ptitle" data-en="ERP Deployment: Odoo and SAP" data-fr="D&eacute;ploiement ERP&nbsp;: Odoo et SAP">ERP Deployment: Odoo and SAP</h3>
+        <p class="pdesc" data-en="Information systems assignments at ITC Consulting in Goma (2021 to 2022): contribution to the deployment and configuration of Odoo and SAP, user training, procedure manuals, user guides and implementation reports." data-fr="Missions en syst&egrave;mes d&rsquo;information chez ITC Consulting &agrave; Goma (2021 &agrave; 2022)&nbsp;: contribution au d&eacute;ploiement et &agrave; la configuration d&rsquo;Odoo et SAP, formation des utilisateurs, manuels de proc&eacute;dures, guides utilisateurs et rapports de mise en &oelig;uvre.">Information systems assignments at ITC Consulting in Goma (2021 to 2022): contribution to the deployment and configuration of Odoo and SAP, user training, procedure manuals, user guides and implementation reports.</p>
+        <div class="pres" data-en="&#8599; Users trained and documentation delivered" data-fr="&#8599; Utilisateurs form&eacute;s et documentation livr&eacute;e">&#8599; Users trained and documentation delivered</div>
+        <div class="ptags"><span class="ptag">Odoo</span><span class="ptag">SAP</span><span class="ptag" data-en="Training" data-fr="Formation">Training</span><span class="ptag">Migration</span></div>
+      </div>
+      <div class="pc fi2">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.3rem">
+          <div class="picon"><span>&#128172;</span></div>
+          <div class="pnum">05</div>
+        </div>
+        <h3 class="ptitle" data-en="OpsQuery Enterprise: Conversational AI for Business KPIs" data-fr="OpsQuery Enterprise&nbsp;: IA Conversationnelle pour le Pilotage d&rsquo;Entreprise">OpsQuery Enterprise: Conversational AI for Business KPIs</h3>
+        <p class="pdesc" data-en="Personal project (2026). A French-language conversational AI agent letting managers query their operational KPIs in plain language and receive automatically generated narrative reports, running on local infrastructure with no data leaving the server." data-fr="Projet personnel (2026). Agent IA conversationnel en fran&ccedil;ais permettant &agrave; des dirigeants d&rsquo;interroger leurs KPIs op&eacute;rationnels en langage naturel et de recevoir des rapports narratifs g&eacute;n&eacute;r&eacute;s automatiquement, en fonctionnement local sans donn&eacute;e sortant du serveur.">Personal project (2026). A French-language conversational AI agent letting managers query their operational KPIs in plain language and receive automatically generated narrative reports, running on local infrastructure with no data leaving the server.</p>
+        <div class="pres" data-en="&#8599; Phase 1 prototype operational, validated on a simulated DRC mining sector dataset" data-fr="&#8599; Prototype Phase 1 op&eacute;rationnel, valid&eacute; sur un jeu de donn&eacute;es simul&eacute; du secteur minier congolais">&#8599; Phase 1 prototype operational, validated on a simulated DRC mining sector dataset</div>
+        <div class="ptags"><span class="ptag">NL-to-SQL</span><span class="ptag">LangChain</span><span class="ptag">FastAPI</span><span class="ptag">React</span></div>
+      </div>
+      <div class="pc fi2" style="transition-delay:.05s">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.3rem">
+          <div class="picon"><span>&#128197;</span></div>
+          <div class="pnum">06</div>
+        </div>
+        <h3 class="ptitle" data-en="Smart Field Scheduler: Automated Agenda for Mobile Teams" data-fr="Agenda Intelligent Terrain&nbsp;: Planification Automatis&eacute;e pour &Eacute;quipes Mobiles">Smart Field Scheduler: Automated Agenda for Mobile Teams</h3>
+        <p class="pdesc" data-en="Personal project. Intelligent scheduling demo for field managers with frequent travel (mining sector, public administration): automatic conflict detection, one-click rescheduling, weather alerts, and SMS reminders built for low-connectivity environments." data-fr="Projet personnel. D&eacute;mo d&rsquo;agenda intelligent pour responsables en d&eacute;placement fr&eacute;quent (secteur minier, administration publique)&nbsp;: d&eacute;tection automatique des conflits, replanification en un clic, alertes m&eacute;t&eacute;o et rappels SMS adapt&eacute;s &agrave; une connectivit&eacute; faible.">Personal project. Intelligent scheduling demo for field managers with frequent travel (mining sector, public administration): automatic conflict detection, one-click rescheduling, weather alerts, and SMS reminders built for low-connectivity environments.</p>
+        <div class="pres" data-en="&#8599; Phase 1 demo validated: conflict detection, rescheduling and weather alerts functional" data-fr="&#8599; D&eacute;mo Phase 1 valid&eacute;e&nbsp;: d&eacute;tection des conflits, replanification et alertes m&eacute;t&eacute;o fonctionnelles">&#8599; Phase 1 demo validated: conflict detection, rescheduling and weather alerts functional</div>
+        <div class="ptags"><span class="ptag">Make</span><span class="ptag">n8n</span><span class="ptag">Google Calendar API</span></div>
+      </div>
+      <div class="pc fi2" style="transition-delay:.1s">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.3rem">
+          <div class="picon"><span>&#9992;</span></div>
+          <div class="pnum">07</div>
+        </div>
+        <h3 class="ptitle" data-en="AgentRelais: Conversational Automation for a Travel Agency" data-fr="AgentRelais&nbsp;: Automatisation Conversationnelle pour Agence de Voyage">AgentRelais: Conversational Automation for a Travel Agency</h3>
+        <p class="pdesc" data-en="Client project, currently in scoping phase. Conversational automation handling client requests arriving outside office hours for a travel agency, with human oversight maintained on every decision." data-fr="Projet client, actuellement en phase de cadrage. Automatisation conversationnelle pour traiter les demandes clients arrivant en dehors des heures de bureau pour une agence de voyage, avec supervision humaine maintenue sur toute d&eacute;cision.">Client project, currently in scoping phase. Conversational automation handling client requests arriving outside office hours for a travel agency, with human oversight maintained on every decision.</p>
+        <div class="pres" data-en="&#8599; Commercial proposal delivered: needs scoping in progress with the client" data-fr="&#8599; Proposition commerciale transmise&nbsp;: cadrage du besoin en cours avec la cliente">&#8599; Commercial proposal delivered: needs scoping in progress with the client</div>
+        <div class="ptags"><span class="ptag" data-en="Automation" data-fr="Automatisation">Automation</span><span class="ptag">Chatbot</span><span class="ptag" data-en="Human oversight" data-fr="Supervision humaine">Human oversight</span></div>
+      </div>
+      <div class="pc fi2" style="transition-delay:.15s">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.3rem">
+          <div class="picon"><span>&#127891;</span></div>
+          <div class="pnum">08</div>
+        </div>
+        <h3 class="ptitle" data-en="UNIKI Pipeline: Academic Fee Management Platform" data-fr="UNIKI Pipeline&nbsp;: Plateforme de Gestion des Frais Acad&eacute;miques">UNIKI Pipeline: Academic Fee Management Platform</h3>
+        <p class="pdesc" data-en="Full-stack platform for the University of Kindu (DRC) automating bank statement reconciliation and student payment tracking, with fuzzy transaction matching, role-based access control, and QR-code verified official documents." data-fr="Plateforme full-stack pour l&rsquo;Universit&eacute; de Kindu (RDC) automatisant le rapprochement bancaire et le suivi des paiements &eacute;tudiants, avec matching flou des transactions, gestion des r&ocirc;les et documents officiels v&eacute;rifiables par QR code.">Full-stack platform for the University of Kindu (DRC) automating bank statement reconciliation and student payment tracking, with fuzzy transaction matching, role-based access control, and QR-code verified official documents.</p>
+        <div class="pres" data-en="&#8599; Automated bank reconciliation and payment tracking" data-fr="&#8599; Rapprochement bancaire et suivi des paiements automatis&eacute;s">&#8599; Automated bank reconciliation and payment tracking</div>
+        <div class="ptags"><span class="ptag">React</span><span class="ptag">Node.js</span><span class="ptag">Supabase</span><span class="ptag">n8n</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="sw">
+    <div class="slabel" data-en="Expertise" data-fr="Expertise">Expertise</div>
+    <h2 class="sh fi2" data-en="Skills &amp; Technologies" data-fr="Comp&eacute;tences &amp; technologies">Skills &amp; Technologies</h2>
+    <div class="sgrid fi2" style="transition-delay:.1s">
+      <div class="sc">
+        <div class="sct" data-en="Artificial Intelligence" data-fr="Intelligence artificielle">Artificial Intelligence</div>
+        <span class="stag">Microsoft Copilot &amp; SharePoint AI</span>
+        <span class="stag">Claude API &amp; RAG Systems</span>
+        <span class="stag">LangChain &amp; Hugging Face</span>
+        <span class="stag">Make &amp; n8n Automation</span>
+        <span class="stag">Gemini &amp; ChatGPT API</span>
+        <span class="stag">Prompt Engineering</span>
+      </div>
+      <div class="sc">
+        <div class="sct" data-en="Tools &amp; Systems" data-fr="Outils &amp; syst&egrave;mes">Tools &amp; Systems</div>
+        <span class="stag">Power BI</span><span class="stag">KoboToolbox</span><span class="stag">SQL</span><span class="stag">Python</span><span class="stag">JavaScript</span><span class="stag">REST API</span><span class="stag">Odoo ERP</span><span class="stag">SAP</span><span class="stag">SharePoint</span><span class="stag">Microsoft 365</span><span class="stag">Excel</span><span class="stag">Make</span><span class="stag">n8n</span>
+      </div>
+      <div class="sc">
+        <div class="sct" data-en="Languages" data-fr="Langues">Languages</div>
+        <span class="stag" data-en="French: C2" data-fr="Fran&ccedil;ais&nbsp;: C2">French: C2</span>
+        <span class="stag" data-en="English: C1 Professional" data-fr="Anglais&nbsp;: C1 Professionnel">English: C1 Professional</span>
+        <span class="stag" data-en="Swahili: Native language" data-fr="Swahili&nbsp;: Langue maternelle">Swahili: Native language</span>
+        <span class="stag" data-en="Lingala: Fluent" data-fr="Lingala&nbsp;: Courant">Lingala: Fluent</span>
+        <p class="cv-note" data-en="Self-assessed levels, no certified language examination." data-fr="Niveaux auto&eacute;valu&eacute;s, sans examen linguistique certifi&eacute;.">Self-assessed levels, no certified language examination.</p>
+        <div class="sct" style="margin-top:1.8rem" data-en="Sectors" data-fr="Secteurs">Sectors</div>
+        <span class="stag" data-en="Information Systems &amp; ERP" data-fr="Syst&egrave;mes d&rsquo;information &amp; ERP">Information Systems &amp; ERP</span>
+        <span class="stag" data-en="Data &amp; Reporting" data-fr="Donn&eacute;es &amp; reporting">Data &amp; Reporting</span>
+        <span class="stag" data-en="Humanitarian / NGO" data-fr="Humanitaire / ONG">Humanitarian / NGO</span>
+        <span class="stag" data-en="Logistics &amp; Supply Chain" data-fr="Logistique &amp; Supply Chain">Logistics &amp; Supply Chain</span>
+        <span class="stag" data-en="Digital Consulting" data-fr="Conseil digital">Digital Consulting</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="sw">
+    <div class="slabel" data-en="Certificates" data-fr="Certificats">Certificates</div>
+    <h2 class="sh fi2" data-en="Training &amp; Certificates" data-fr="Formations &amp; certificats">Training &amp; Certificates</h2>
+    <div class="cgrid fi2" style="transition-delay:.1s">
+      <div class="cc">
+        <div class="cc-dot"><span>&#128230;</span></div>
+        <div>
+          <div class="cc-name" data-en="Certificate Program in Procurement and Logistics" data-fr="Programme certifiant en Approvisionnement et Logistique">Certificate Program in Procurement and Logistics</div>
+          <div class="cc-org">DisasterReady &bull; CILT-accredited course</div>
+          <div class="cc-year" data-en="October 2025" data-fr="Octobre 2025">October 2025</div>
+        </div>
+      </div>
+      <div class="cc">
+        <div class="cc-dot"><span>&#128202;</span></div>
+        <div>
+          <div class="cc-name" data-en="Gender-Responsive Monitoring &amp; Evaluation" data-fr="Gender-Responsive Monitoring &amp; Evaluation">Gender-Responsive Monitoring &amp; Evaluation</div>
+          <div class="cc-org">UNICEF &bull; Agora</div>
+          <div class="cc-year" data-en="October 2025" data-fr="Octobre 2025">October 2025</div>
+        </div>
+      </div>
+      <div class="cc">
+        <div class="cc-dot"><span>&#9729;</span></div>
+        <div>
+          <div class="cc-name" data-en="AWS Certified AI Practitioner (AIF-C01) learning path, certificate of completion" data-fr="Parcours AWS Certified AI Practitioner (AIF-C01), certificat d&rsquo;ach&egrave;vement">AWS Certified AI Practitioner (AIF-C01) learning path, certificate of completion</div>
+          <div class="cc-org">Amazon Web Services</div>
+          <div class="cc-year" data-en="July 2026" data-fr="Juillet 2026">July 2026</div>
+        </div>
+      </div>
+      <div class="cc">
+        <div class="cc-dot"><span>&#9729;</span></div>
+        <div>
+          <div class="cc-name" data-en="Exploring AI Use Cases and Applications, certificate of completion" data-fr="Exploring AI Use Cases and Applications, certificat d&rsquo;ach&egrave;vement">Exploring AI Use Cases and Applications, certificate of completion</div>
+          <div class="cc-org">Amazon Web Services</div>
+          <div class="cc-year" data-en="July 2026" data-fr="Juillet 2026">July 2026</div>
+        </div>
+      </div>
+      <div class="cc">
+        <div class="cc-dot"><span>&#127941;</span></div>
+        <div>
+          <div class="cc-name" data-en="AI Engineering Programme" data-fr="Programme d&rsquo;ing&eacute;nierie IA">AI Engineering Programme</div>
+          <div class="cc-org">AI Belgium Academy</div>
+          <div class="cc-year">2025</div>
+        </div>
+      </div>
+      <div class="cc">
+        <div class="cc-dot"><span>&#127891;</span></div>
+        <div>
+          <div class="cc-name" data-en="Freelancing &amp; AI, 6-week intensive course" data-fr="Freelancing &amp; IA, formation intensive de 6 semaines">Freelancing &amp; AI, 6-week intensive course</div>
+          <div class="cc-org">Kadea Academy &bull; UK FCDO &bull; ITC</div>
+          <div class="cc-year">2026</div>
+        </div>
+      </div>
+      <div class="cc">
+        <div class="cc-dot"><span>&#128274;</span></div>
+        <div>
+          <div class="cc-name" data-en="Artificial Intelligence &amp; Cybersecurity" data-fr="Intelligence Artificielle &amp; Cybers&eacute;curit&eacute;">Artificial Intelligence &amp; Cybersecurity</div>
+          <div class="cc-org" data-en="Professional certificate" data-fr="Certification professionnelle">Professional certificate</div>
+          <div class="cc-year">2025</div>
+        </div>
+      </div>
+      <div class="cc">
+        <div class="cc-dot"><span>&#128203;</span></div>
+        <div>
+          <div class="cc-name" data-en="Project Management Fundamentals" data-fr="Fondamentaux de la gestion de projet">Project Management Fundamentals</div>
+          <div class="cc-org">DisasterReady.org &bull; Cornerstone OnDemand</div>
+          <div class="cc-year" data-en="April 2026" data-fr="Avril 2026">April 2026</div>
+        </div>
+      </div>
+      <div class="cc">
+        <div class="cc-dot"><span>&#128666;</span></div>
+        <div>
+          <div class="cc-name" data-en="Humanitarian Logistics" data-fr="Logistique Humanitaire">Humanitarian Logistics</div>
+          <div class="cc-org">Humanitarian Leadership Academy &bull; Kaya</div>
+          <div class="cc-year">2025</div>
+        </div>
+      </div>
+      <div class="cc">
+        <div class="cc-dot"><span>&#128200;</span></div>
+        <div>
+          <div class="cc-name" data-en="Unlocking the Supply Chain: A Guide for Non-Supply Chain Staff" data-fr="Unlocking the Supply Chain&nbsp;: A Guide for Non-Supply Chain Staff">Unlocking the Supply Chain: A Guide for Non-Supply Chain Staff</div>
+          <div class="cc-org">Save the Children &bull; HELP Logistics</div>
+          <div class="cc-year" data-en="October 2025" data-fr="Octobre 2025">October 2025</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="ci">
+    <div class="fi2">
+      <div class="slabel" style="color:var(--gold)" data-en="Contact" data-fr="Contact">Contact</div>
+      <h2 class="ch" data-en="Let&rsquo;s work <em>together.</em>" data-fr="Travaillons <em>ensemble.</em>">Let&rsquo;s work <em>together.</em></h2>
+      <p class="cd" data-en="Open to positions and assignments in logistics and supply chain, information systems and ERP, data, and AI and automation. Based in Kinshasa, available for field missions and remote work." data-fr="Ouvert aux postes et missions en logistique et supply chain, syst&egrave;mes d&rsquo;information et ERP, donn&eacute;es, et IA et automatisation. Bas&eacute; &agrave; Kinshasa, disponible pour les missions de terrain et le travail &agrave; distance.">Open to positions and assignments in logistics and supply chain, information systems and ERP, data, and AI and automation. Based in Kinshasa, available for field missions and remote work.</p>
+      <a href="mailto:emmanuel.bagi.n@gmail.com" class="cl"><div class="cicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3zM5.3 7 12 11.4 18.7 7z"/></svg></div><div><div class="clabel">Email</div><div class="cval">emmanuel.bagi.n@gmail.com</div></div></a>
+      <a href="https://wa.me/243995504241" class="cl" target="_blank" rel="noopener"><div class="cicon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 1.8 6.5L4 29l7.7-1.8A12.9 12.9 0 0 0 16 28c6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.6c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.6 1.1 1.1-4.4-.3-.5A10.6 10.6 0 1 1 16 25.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8.6-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.3-.2-.7-.4z"/></svg></div><div><div class="clabel">WhatsApp</div><div class="cval">+243&nbsp;995&nbsp;504&nbsp;241</div></div></a>
+      <a href="tel:+243995504241" class="cl"><div class="cicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></div><div><div class="clabel" data-en="Phone" data-fr="T&eacute;l&eacute;phone">Phone</div><div class="cval">+243&nbsp;995&nbsp;504&nbsp;241</div></div></a>
+      <a href="tel:+243839185581" class="cl"><div class="cicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></div><div><div class="clabel" data-en="Phone" data-fr="T&eacute;l&eacute;phone">Phone</div><div class="cval">+243&nbsp;839&nbsp;185&nbsp;581</div></div></a>
+      <a href="https://www.linkedin.com/in/emmanuel-bagi-n" class="cl" target="_blank" rel="noopener"><div class="cicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.7c0-1.36-.03-3.1-1.9-3.1-1.9 0-2.2 1.48-2.2 3v5.8H9z"/></svg></div><div><div class="clabel">LinkedIn</div><div class="cval">linkedin.com/in/emmanuel-bagi-n</div></div></a>
+    </div>
+    <div class="fi2" style="transition-delay:.15s">
+      <form class="cform" id="cform" novalidate>
+        <div class="fg"><label class="fl" for="fn" data-en="Your name *" data-fr="Votre nom *">Your name *</label><input type="text" class="fi" id="fn" name="name" autocomplete="name" required data-en-ph="Your full name" data-fr-ph="Votre nom complet" placeholder="Your full name"/></div>
+        <div class="fg"><label class="fl" for="fe" data-en="Email address *" data-fr="Adresse e-mail *">Email address *</label><input type="email" class="fi" id="fe" name="email" autocomplete="email" required data-en-ph="name@organisation.org" data-fr-ph="nom@organisation.org" placeholder="name@organisation.org"/></div>
+        <div class="fg"><label class="fl" for="fo" data-en="Organisation" data-fr="Organisation">Organisation</label><input type="text" class="fi" id="fo" name="organisation" autocomplete="organization" data-en-ph="Your company or organisation" data-fr-ph="Votre entreprise ou organisation" placeholder="Your company or organisation"/></div>
+        <div class="fg"><label class="fl" for="fm" data-en="Message *" data-fr="Message *">Message *</label><textarea class="ft" id="fm" name="message" required data-en-ph="Tell me about your position, project or need" data-fr-ph="D&eacute;crivez votre poste, votre projet ou votre besoin" placeholder="Tell me about your position, project or need"></textarea></div>
+        <button type="submit" class="bsend" data-en="Send message &#8594;" data-fr="Envoyer le message &#8594;">Send message &#8594;</button>
+        <p id="fstatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <span class="fc">&copy; 2026 Emmanuel Nduwayo Bagi. <span data-en="All rights reserved." data-fr="Tous droits r&eacute;serv&eacute;s.">All rights reserved.</span></span>
+  <span class="fm" data-en="Kinshasa, Democratic Republic of the Congo" data-fr="Kinshasa, R&eacute;publique d&eacute;mocratique du Congo">Kinshasa, Democratic Republic of the Congo</span>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="float-btns">
+  <button type="button" class="float-top" id="ftop" aria-label="Back to top" data-en-aria="Back to top" data-fr-aria="Retour en haut">&#8679;</button>
+  <a href="https://wa.me/243995504241" class="float-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.373 3 4 8.373 4 15c0 2.385.668 4.61 1.832 6.5L4 29l7.7-1.807A12.94 12.94 0 0 0 16 28c6.627 0 12-5.373 12-12S22.627 3 16 3zm5.938 16.938c-.25.703-1.463 1.34-2.013 1.383-.55.043-1.063.22-3.588-.75-3.013-1.163-4.913-4.25-5.063-4.45-.15-.2-1.25-1.663-1.25-3.175s.788-2.263 1.075-2.575c.287-.312.625-.388.833-.388.208 0 .413.002.594.01.19.01.45-.072.703.537.263.625.888 2.163.963 2.313.075.15.125.325.025.525-.1.2-.15.325-.3.5-.15.175-.313.388-.45.525-.15.15-.305.313-.13.613.175.3.775 1.275 1.663 2.063 1.15 1.025 2.113 1.35 2.413 1.5.3.15.475.125.65-.075.175-.2.75-.875.95-1.175.2-.3.4-.25.675-.15.275.1 1.738.82 2.038.97.3.15.5.225.575.35.075.125.075.725-.175 1.428z"/></svg>
+  </a>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.remove('no-js');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var currentLang = 'en';
+  var TITLES = {
+    en: 'Emmanuel NDUWAYO BAGI | Logistics, Information Systems & AI',
+    fr: 'Emmanuel NDUWAYO BAGI | Logistique, systèmes d’information et IA'
+  };
+  var MSG = {
+    en: { required: 'Please fill in your name, a valid email address and your message.',
+          opened: 'Your email application should now open with the message ready to send to emmanuel.bagi.n@gmail.com.' },
+    fr: { required: 'Veuillez indiquer votre nom, une adresse e-mail valide et votre message.',
+          opened: 'Votre messagerie devrait s’ouvrir avec le message prêt à envoyer à emmanuel.bagi.n@gmail.com.' }
+  };
+  var WA_TEXT = {
+    en: 'Hello Emmanuel, I found your portfolio and would like to get in touch.',
+    fr: 'Bonjour Emmanuel, j’ai consulté votre portfolio et je souhaite vous contacter.'
+  };
+  var cvAvailable = false;
+
+  function setLang(lang) {
+    currentLang = lang;
+    root.lang = lang;
+    ['en', 'fr'].forEach(function (l) {
+      var b = document.getElementById('btn-' + l);
+      b.classList.toggle('active', l === lang);
+      b.setAttribute('aria-pressed', l === lang ? 'true' : 'false');
+    });
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      if (el.id === 'cv-btn') return;
+      var v = el.getAttribute('data-' + lang);
+      if (v !== null) el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-en-ph]').forEach(function (el) { el.placeholder = el.getAttribute('data-' + lang + '-ph'); });
+    document.querySelectorAll('[data-en-alt]').forEach(function (el) { el.alt = el.getAttribute('data-' + lang + '-alt').replace('&rsquo;', '’'); });
+    document.querySelectorAll('[data-en-aria]').forEach(function (el) { el.setAttribute('aria-label', el.getAttribute('data-' + lang + '-aria')); });
+    document.title = TITLES[lang];
+    updateCvButton();
+    updateWhatsApp();
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+
+  function updateWhatsApp() {
+    document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (a) {
+      a.href = 'https://wa.me/243995504241?text=' + encodeURIComponent(WA_TEXT[currentLang]);
+    });
+  }
+
+  // CV : lien de téléchargement seulement si le PDF approuvé est publié à côté de index.html
+  function updateCvButton() {
+    var b = document.getElementById('cv-btn');
+    if (!b) return;
+    if (cvAvailable) {
+      b.href = b.getAttribute('data-cv-file');
+      b.setAttribute('download', '');
+      b.innerHTML = b.getAttribute('data-' + currentLang + '-dl');
+    } else {
+      b.removeAttribute('download');
+      b.innerHTML = b.getAttribute('data-' + currentLang);
+    }
+  }
+  (function checkCv() {
+    var b = document.getElementById('cv-btn');
+    if (!b || !window.fetch || location.protocol === 'file:') return;
+    fetch(b.getAttribute('data-cv-file'), { method: 'HEAD', cache: 'no-store' })
+      .then(function (r) {
+        var type = r.headers.get('content-type') || '';
+        cvAvailable = r.ok && type.indexOf('pdf') !== -1;
+        updateCvButton();
+      })
+      .catch(function () {});
+  })();
+
+  // Langue : préférence enregistrée, sinon langue du navigateur
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var param = (location.search.match(/[?&]lang=(en|fr)/) || [])[1];
+  var initial = param || saved || ((navigator.language || '').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en');
+  document.getElementById('btn-en').addEventListener('click', function () { setLang('en'); });
+  document.getElementById('btn-fr').addEventListener('click', function () { setLang('fr'); });
+  setLang(initial);
+
+  // Menu mobile
+  var menu = document.getElementById('mobile-menu');
+  var burger = document.getElementById('hamburger');
+  function openMenu(open) {
+    menu.classList.toggle('open', open);
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) { menu.removeAttribute('hidden'); } else { menu.setAttribute('hidden', ''); }
+  }
+  burger.addEventListener('click', function () { openMenu(!menu.classList.contains('open')); });
+  menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { openMenu(false); }); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.classList.contains('open')) { openMenu(false); burger.focus(); }
+  });
+  window.addEventListener('resize', function () { if (window.innerWidth > 62.5 * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16)) openMenu(false); });
+
+  // Retour en haut
+  var ftop = document.getElementById('ftop');
+  window.addEventListener('scroll', function () { ftop.classList.toggle('show', window.scrollY > 400); }, { passive: true });
+  ftop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }); });
+
+  // Bouton WhatsApp flottant : masqué quand l'accueil ou la section contact (qui ont déjà WhatsApp) sont visibles
+  var floats = document.querySelector('.float-btns');
+  if (floats && 'IntersectionObserver' in window) {
+    var visibleZones = {};
+    var zobs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { visibleZones[en.target.id || en.target.tagName] = en.isIntersecting; });
+      floats.classList.toggle('is-hidden', !!(visibleZones.hero || visibleZones.contact || visibleZones.FOOTER));
+    }, { threshold: 0.15 });
+    ['hero', 'contact'].forEach(function (id) { var el = document.getElementById(id); if (el) zobs.observe(el); });
+    var foot = document.querySelector('footer'); if (foot) zobs.observe(foot);
+  }
+
+  // Boutons flottants : cachés en descendant, réaffichés en remontant ou en fin de page
+  if (floats) {
+    var lastY = window.scrollY;
+    window.addEventListener('scroll', function () {
+      var y = window.scrollY, atEnd = (window.innerHeight + y) >= document.documentElement.scrollHeight - 4;
+      if (Math.abs(y - lastY) > 6) { floats.classList.toggle('is-reading', y > lastY && !atEnd && y > 200); lastY = y; }
+    }, { passive: true });
+  }
+
+  // Apparition au défilement
+  var fels = document.querySelectorAll('.fi2');
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    fels.forEach(function (el) { el.classList.add('visible'); });
+  } else {
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('visible'); obs.unobserve(en.target); } });
+    }, { threshold: 0.08 });
+    fels.forEach(function (el) { obs.observe(el); });
+  }
+
+  // Compteurs animés (valeur finale déjà présente dans le HTML)
+  var about = document.getElementById('about');
+  if (about && !reduceMotion && 'IntersectionObserver' in window) {
+    var cobs = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      cobs.disconnect();
+      document.querySelectorAll('[data-count]').forEach(function (el) {
+        var target = parseInt(el.getAttribute('data-count'), 10), suffix = el.getAttribute('data-suffix') || '', start = null;
+        function step(ts) {
+          if (!start) start = ts;
+          var p = Math.min((ts - start) / 1200, 1);
+          el.textContent = Math.round(p * target) + suffix;
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+    }, { threshold: 0.3 });
+    cobs.observe(about);
+  }
+
+  // Formulaire : ouvre la messagerie avec le message prérempli
+  var form = document.getElementById('cform');
+  var status = document.getElementById('fstatus');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements; var name = f['name'].value.trim(), email = f['email'].value.trim(), org = f['organisation'].value.trim(), msg = f['message'].value.trim();
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!name || !emailOk || !msg) {
+      status.textContent = MSG[currentLang].required;
+      status.classList.add('err');
+      (!name ? f['name'] : !emailOk ? f['email'] : f['message']).focus();
+      return;
+    }
+    status.classList.remove('err');
+    var subject = 'Portfolio contact: ' + name + (org ? ' (' + org + ')' : '');
+    var body = 'Name: ' + name + '\nEmail: ' + email + '\nOrganisation: ' + (org || '-') + '\n\n' + msg;
+    window.location.href = 'mailto:emmanuel.bagi.n@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    status.textContent = MSG[currentLang].opened;
+  });
+})();
+</script>
+</body>
+</html>
